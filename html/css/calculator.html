@@ -1,0 +1,96 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        table, tr, td, th {
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 20px;
+            text-align: center;
+         
+        }
+        #k {
+            background-color: powderblue;
+        }
+        #i {
+            background-color: orange;
+        }
+        td, th {
+            width: 50px;
+            height: 50px;
+        }
+        input {
+            width: 19.30%;
+            text-align: right;
+            padding: 15px;
+            font-size: 20px;
+            background-color:black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Display -->
+    <input type="text" id="display" disabled>
+
+    <!-- Calculator Buttons -->
+    <table width="400px" height="400px">
+       
+        <tr>
+            <th onclick="appendToDisplay('+')"><i class="fa-solid fa-plus"></i></th>
+            <th onclick="appendToDisplay('-')"><i class="fa-solid fa-minus"></i></th>
+            <td onclick="appendToDisplay('*')"><i class="fa-solid fa-xmark"></i></td>
+            <td onclick="appendToDisplay('/')"><i class="fa-solid fa-divide"></i></td>
+        </tr>
+        <tr>
+            <td onclick="appendToDisplay('7')"><i class="fa-solid fa-7"></i></td>
+            <td onclick="appendToDisplay('8')"><i class="fa-solid fa-8"></i></td>
+            <td onclick="appendToDisplay('9')"><i class="fa-solid fa-9"></i></td>
+            <td rowspan="4" id="i" onclick="calculateResult()"><i class="fa-solid fa-equals"></i></td>
+        </tr>
+        <tr>
+            <td onclick="appendToDisplay('4')"><i class="fa-solid fa-4"></i></td>
+            <td onclick="appendToDisplay('5')"><i class="fa-solid fa-5"></i></td>
+            <td onclick="appendToDisplay('6')"><i class="fa-solid fa-6"></i></td>
+        </tr>
+        <tr>
+            <td onclick="appendToDisplay('1')"><i class="fa-solid fa-1"></i></td>
+            <td onclick="appendToDisplay('2')"><i class="fa-solid fa-2"></i></td>
+            <td onclick="appendToDisplay('3')"><i class="fa-solid fa-3"></i></td>
+        </tr>
+        <tr>
+            <td onclick="appendToDisplay('0')"><i class="fa-solid fa-0"></i></td>
+            <td onclick="appendToDisplay('.')">.</td>
+            <td onclick="clearDisplay()"><i class="fa-solid fa-eraser"></i></td>
+        </tr>
+    </table>
+
+    <script src="https://kit.fontawesome.com/d55bc899c8.js" crossorigin="anonymous"></script>
+
+    <script>
+        // Function to append to the display
+        function appendToDisplay(value) {
+            document.getElementById('display').value += value;
+        }
+
+        // Function to clear the display
+        function clearDisplay() {
+            document.getElementById('display').value = '';
+        }
+
+        // Function to calculate the result
+        function calculateResult() {
+            let expression = document.getElementById('display');
+            try {
+                expression.value= eval(expression.value); // Evaluate the expression
+            } catch (error) {
+                expression.value = 'Error'; // Show error if invalid expression
+            }
+        }
+    </script>
+
+</body>
+</html>

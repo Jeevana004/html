@@ -1,0 +1,42 @@
+div{
+    height: 200px;
+    width:200px;
+    background-color: aqua;
+     margin: 100px auto; 
+    color: black;
+    font-size: 20px;
+    /* transform: rotate(-80deg); */
+    /* transform: rotateX('180deg');
+    transform: rotateY('360deg'); */
+
+    /* transform: scale(0.1); */
+    /* transform: scaleX(2);
+    transform: scaleY(2); */
+
+    /* transform:translate(100px , 200px) ;
+    transform: translateX(100px);
+    transform: translateY(100px); */
+
+
+    /* transform: skew(40deg);
+    transform: skewX(10deg);
+    transform: skewY(50deg); */
+
+    /* transition-duration: 3s;
+    transition-delay: 2s;
+    transition-timing-function:ease; */
+
+    /* transition: all 2s steps(5) 1s ; */
+
+
+}
+div:hover{
+    /* transform: rotate(45deg); */
+    /* transform: skew(45deg); */
+    /* transform: scale(1.5); */
+
+    /* transform: translate(100px); */
+
+    /* transform: scale(2) skew(360deg) translate(200px); */
+    transform: perspective(500px) scaleZ(3) rotateX(-50deg);
+}

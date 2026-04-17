@@ -1,0 +1,124 @@
+/* section{
+      display:flex;
+     border: 2px solid;
+      justify-content: space-evenly;
+    height:800px;
+    width: 1500px;
+     align-items: flex-start;
+      flex-direction: row;
+     flex-wrap: wrap;
+ }
+ .div-1{
+    height:200px;
+    width:200px;
+    background-color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+.div-2{
+    height:300px;
+    width:200px;
+    background-color: white;
+
+} */
+/* *{
+    background-color: black;
+}
+form{
+    color: white;
+    font-size: 50px;
+}
+.div{
+    height: 700px;
+    width: 500px;
+    margin-left: 500px;
+    margin-top: 150px;
+    display: flex;
+    border: white 4px groove;
+    border-radius: 25px;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 2px 2px 10px 15px aqua ;
+}
+input{
+    color: white;
+    align-items: start;
+} */
+*
+{
+    background-color: black;
+}
+
+.div1
+{
+  height: 470px;
+  width: 350px; 
+  left: 40%;
+  top: 25%;
+  position: absolute;
+  border: solid;
+  background-color: black;
+  border-radius: 20px ;
+  box-shadow:  3px 1px 25px 14px rgb(30, 207, 247),-3px -1px 25px 14px rgb(14, 177, 214); ; 
+}
+
+h1
+{
+    color: white;
+    text-align: center;
+    padding-top: 10%;
+    font-family: sans-serif;
+}
+
+.div2,label,.div4
+{
+  padding-top: 20px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+p,.div3
+{
+  padding-left: 35px;
+}
+
+button
+{
+  left: 23px;
+  top: 68%;
+  height: 35px;
+  width: 300px;
+  padding-top: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: solid rgb(14, 177, 214);
+  border-radius: 30px;
+  position: absolute;
+  z-index: 1;
+  background-color: rgb(14, 177, 214);
+}
+
+.div5
+{
+  color: white;
+  position: absolute;
+  left: 55px;
+  top: 77%;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+pre
+{
+  font-family: sans-serif;
+  display: inline-block;
+  color:rgb(14, 177, 214) ;
+
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="">
+        <label for="fname">firstname:</label>
+        <input type="text" id="fname" placeholder="enter name" minlength="4" maxlength="7" pattern="[A-Za-z]{5,8}" autofocus size="30" required><br>
+        <br>
+        <input type="number" min="18" max="32" step="2" placeholder="age"><br> <br>
+        <input type="tel" placeholder="enter phno" pattern="[0-9]{10}"><br> <br>
+        <input type="date" min="2000-10-01" max="2010-12-31"><br> <br>
+        <input type="file" accept="image/*,audio/*,video/*" multiple><br> <br>
+        <input type="radio" name="gender" value="male">
+            <label for="">male</label> <br>
+            <input type="radio" name="gender" value="female">
+            <label for="">female</label> <br>
+            <input type="radio" name="gender" value="others"  disabled>
+            <label for="">others</label><br> <br>
+        <input type="submit">
+
+    </form>
+</body>
+
+</html>

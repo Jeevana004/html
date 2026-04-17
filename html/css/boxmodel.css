@@ -1,0 +1,103 @@
+/* p{
+    height: 500px;
+    width:500px;
+    border:2px solid;
+    text-align: justify;
+    padding-left: 20px;
+    padding-right: 40px;
+    padding-top: 60px;
+    padding-bottom: 20px;
+    margin-left: 100px;
+    border-style: solid double dotted dashed;
+    
+} */
+
+/* b{
+    background-color: aqua;
+    height:300px;
+    width:400px;
+    padding:30px;
+    margin-left: 300px;
+    margin-top: 300px;
+
+} */
+/* img{
+    height:300px;
+    width:200px;
+    padding:50px;
+    border:1px solid;
+    margin-left: 100px;
+    margin-top: 100px;
+    margin-right: 100px;
+    margin-bottom: 100px;
+} */
+
+/* 
+.content-box{
+    height:200px;
+    width:200px;
+    background-color: aqua;
+    border:2px solid;
+    padding:50px;
+    font-size:50px;
+    color:white;
+    box-sizing: content-box;
+    margin:100px auto;
+    box-shadow: 20px 20px 10px pink;
+    box-shadow: 0px 0px 10px pink;
+    box-shadow: 0px 0px 10px pink inset;
+    box-shadow: 10px 10px pink , 20px 20px aqua , 20px 30px palevioletred;
+} */
+div{
+    height:200px;
+    width:200px;
+    background-color:blue;
+    border:2px solid;
+    /* padding:50px; */
+    font-size:50px;
+    /* color:white; */
+    box-sizing: content-box;
+    margin:100px auto;
+    /* box-shadow: 20px 20px 10px blue;
+    box-shadow: -2px 2px 10px green;
+    box-shadow: 2px 2px 10px yellow; */
+    box-shadow: -10px -10px green, 20px 20px yellow;
+    
+}
+
+
+
+
+/* .border-box{
+    height:200px;
+    width:200px;
+    background-color: aqua;
+    border:20px solid;
+    padding:50px;
+    font-size:50px;
+    color:white;
+    box-sizing: border-box;
+} */
+
+div{
+    height: 300px;
+    width: 200px;
+    border-image-source: linear-gradient(red,black,aqua);
+    border-image-width: 20px;
+    border-image-slice: 20;
+}
+
+
+/* div{
+    height:500px;
+    width:500px;
+    border-image-source: linear-gradient(orange,white,green );
+    border-image-width: 20px;
+    border-image-slice: 30;
+}
+img{
+    height: 400px;
+    width:400px;
+margin-top: 30px;margin-left: 30px;
+} */
+

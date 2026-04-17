@@ -1,0 +1,32 @@
+/* div{
+    border:2px solid;
+    height:200px;
+    width:200px;
+    background-color: brown; */
+    /* border-radius: 10px;
+    border-radius: 10px 50px;
+    border-radius: 10px 50px 30px 100px; */
+
+    /* border-radius: 100px;
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px; */
+/* 
+    margin:200px; */
+
+p{
+    height: 350px;
+    width:300px;
+    text-align: justify;
+    margin:100px auto;
+    border-image-source: url(https://img.freepik.com/premium-vector/black-white-vintage-baroque-ornament-floral-border-design_914793-284.jpg?w=360);
+    border-image-width: 20px;
+    border-image-slice: 40 10 30 50 fill;
+    border-image-outset: 40px;
+}
+
+
+
+

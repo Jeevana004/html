@@ -1,0 +1,47 @@
+section{
+    height:400px;
+    width:500px;
+    border:2px solid;
+    display:grid;
+    /* grid-template-columns: 100px 200px 100px;
+    grid-template-columns: auto auto auto auto;
+    grid-template-columns: auto 100px auto;
+
+    grid-template-columns: 1fr 1.5fr 2fr;
+
+    grid-template-columns: repeat(3,200px);
+    grid-template-columns: repeat(2,200px 300px);
+    grid-template-columns: 200px repeat(2,100px);
+    grid-template-columns: repeat(auto-fill, 500px); */
+
+
+    grid-template-columns: 250px 250px;
+    /* column-gap: 10px;
+    row-gap: 10px; */
+    /* gap: 10px 30px;  shorthand property */
+}
+.div-1{
+    background-color: aqua;
+    grid-column-start:1px ;
+    grid-column-end: 2px;
+    grid-row-start: 2px;
+    grid-row-end: 3px;
+    
+}
+.div-2{
+    background-color: rebeccapurple;
+    
+
+}
+.div-3{
+    background-color: magenta;
+}
+.div-4{
+    background-color: crimson;
+}
+.div-5{
+    background-color: chocolate;
+}
+.div-6{
+    background-color: blue;
+}

@@ -1,0 +1,48 @@
+
+.div-1{
+    height:300px;
+    width:300px;
+    background-color: red;
+    position:relative;
+    z-index: 1;
+    left:10px;
+    top: 20px;
+}
+.div-2{
+    height: 300px;
+    width:300px;
+    background-color:black;
+    position:absolute;
+    z-index: 2;
+    left: 35px;
+    bottom: 180px;
+    margin-left: 200px;
+}
+
+.div-3{
+    height: 300px;
+    width:300px;
+    background-color:blue;
+    position:absolute;
+    z-index:4;
+    left:10px;
+    bottom: 8px;
+
+}
+.div-4{
+    height: 300px;
+    width:300px;
+    background-color:blue;
+    position:absolute;
+    left:400px;
+    z-index: 4;
+    top: 30px;
+}
+.div-5{
+    height: 300px;
+    width:300px;
+    background-color:red;
+    position:absolute;
+    left:380px;
+    top:350px;
+}

@@ -1,0 +1,107 @@
+/* a:link{
+    color:black;
+}
+a:visited{
+    color:green;
+}
+a:active{
+    color:blueviolet;
+}
+h1:hover{
+    background-color: aqua;
+}
+input:focus{
+    background-color: crimson;
+    color: green;
+} */
+
+/* ul li:first-child{
+    color: aqua;
+}
+ul li:last-child{
+     color: blueviolet;
+}
+ul li:nth-last-child(odd){
+    color: darkgreen;
+} */
+/* input:nth-last-of-type(even){
+    background-color: deeppink;
+} */
+/* input:nth-last-child(odd){
+    background-color: cadetblue;
+} */
+/* input:enabled{
+    background-color: blue;
+}
+input:disabled{
+    background-color: cadetblue;
+}
+input:checked{
+    outline:2px solid pink;
+} */
+
+/*........... pseudo element ..........*/
+/* p::first-letter{
+    color:brown;
+}
+p::first-line{
+    color: chartreuse;
+}
+p::before{
+    content:"Good evening";
+    content:url(../muslim-7747745_640.webp);
+    /* content:"Good evenng"; */
+/* }
+p::after{
+    content:"thank you.........";
+}
+p::selection{
+    background-color: darkmagenta;
+    color: deeppink;
+}
+li::marker{
+    color:cornflowerblue;
+    font-size: 40px;
+} */ 
+
+/* .....attribute.... */
+/* a[target]{
+    color: crimson;
+}
+a[target="_top"]{
+    color: darkblue;
+}
+a[title~="are"]{
+    color: lawngreen;
+}
+a[title |="all"]{
+    background-color: maroon;
+} */
+/* a[title^="a"]{
+    background-color: brown;
+}
+a[title $="d"]{
+    background-color: chocolate;
+}
+a[title *="z"]{
+    background-color: chartreuse;
+} */
+
+
+/* TEXT SHADOW */
+/* h1{
+    text-shadow: 0px  0px 5px  palevioletred;
+} */
+
+
+
+/* .....font properties..... */
+
+
+
+p{
+    font-size: 30px;
+    font-weight: bolder;
+    font-style: oblique;
+    font-variant:small-caps;
+}

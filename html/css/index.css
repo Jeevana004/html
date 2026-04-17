@@ -1,0 +1,15 @@
+*{
+    background-color: black;
+}
+#heading{
+    background-color:green;
+}
+.data{
+    background-color: crimson;
+}
+#heading-1{
+    background-color:black;
+}
+h1,p{
+    background-color: pink;
+}
